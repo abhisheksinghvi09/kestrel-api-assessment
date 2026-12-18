@@ -2,7 +2,7 @@
 
 Welcome to Kestrel Labs. This repo is what the previous engineer left behind. It does not work yet. Your job is to find out why and fix it.
 
-The full task list is in the assessment document you were sent. This README only covers setup.
+The full task list is in [ASSESSMENT.md](ASSESSMENT.md). This README only covers setup.
 
 ## What you need
 
@@ -32,6 +32,7 @@ The full task list is in the assessment document you were sent. This README only
 | `docker-compose.yml` | Broken. See Task 2. |
 | `.github/workflows/deploy.yml` | Broken. See Task 3. |
 | `deploy.sh` | Placeholder deploy script |
+| `ASSESSMENT.md` | The tasks. Read this first. |
 | `ANSWERS.md` | Write your answers here |
 
 ## Rules
