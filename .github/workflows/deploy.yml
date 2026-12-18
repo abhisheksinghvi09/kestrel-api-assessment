@@ -1,0 +1,12 @@
+name: deploy
+on:
+  push:
+    branches: [master]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "Deploying with token ${{ secrets.DEPLOY_TOKEN }}"
+      - run: docker build -t Kestrel-API:latest .
+      - run: ./deploy.sh
